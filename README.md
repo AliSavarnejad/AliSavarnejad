@@ -72,3 +72,15 @@ The portfolio follows a practical sequence:
 
 ```text
 Network → Protocol → Data → Industrial AI
+```
+
+This means:
+
+- Project 1 explains where industrial data moves in an IT/OT network.
+- Project 2 explains how selected machine data can be exposed through OPC UA.
+- The next database/MES project will explain how production data can be stored, structured, and prepared for MES/database use.
+- The machine learning project shows the later direction toward industrial data and AI.
+
+## Goal
+
+My goal is to move toward IT/OT and industrial data roles while using my PLC and automation experience as a strong technical foundation.
