@@ -1,85 +1,120 @@
-# Ali Savarnejad
+# Ali Savar Nejad
 
-PLC/SPS Programmer and Automation Engineer in Germany, building a practical IT/OT transition portfolio based on industrial automation experience.
+PLC/SPS Programmer and Automation Engineer in Germany, building practical IT/OT portfolio projects based on industrial automation experience.
+
+My background is in Siemens PLC programming, TIA Portal, STEP 7, WinCC/HMI/SCADA, commissioning, troubleshooting, industrial networks, drives, robot interfaces, and production automation systems.
+
+I am expanding my automation background toward IT/OT topics such as industrial network architecture, OPC UA, machine connectivity, production data flow, SCADA/MES interfaces, SQL-based production data modeling, validation, and industrial data analysis.
+
+---
 
 ## Current Focus
 
-I am developing portfolio projects that connect my PLC and automation background with IT/OT topics such as industrial network architecture, OPC UA, machine connectivity, production data flow, SCADA/MES interfaces, and database-oriented production data modeling.
+I am building a practical portfolio that connects automation engineering with IT/OT and industrial data topics.
 
-My target direction is:
+The main direction is:
 
-**Junior IT/OT Engineer with strong PLC and automation background**
+```text
+PLC / Automation → IT/OT → Machine Data → Production Data → Industrial Analytics
+```
 
-I am not junior in automation. My transition focus is IT/OT, machine data, and production connectivity.
+My target direction is an Automation Engineer role with IT/OT focus, or an IT/OT role where my PLC and automation background is a strong technical foundation.
+
+---
 
 ## Technical Background
 
-- Siemens PLC programming
-- TIA Portal and STEP 7
-- WinCC and WinCC Unified
-- HMI/SCADA systems
-- Commissioning and troubleshooting
-- Industrial networks
-- Drives and robot interfaces
-- PLC-to-HMI and PLC-to-SCADA communication
-- Production automation documentation
+* Siemens PLC programming
+* TIA Portal and STEP 7
+* WinCC and WinCC Unified
+* HMI/SCADA systems
+* Commissioning and troubleshooting
+* Industrial networks
+* Drives and robot interfaces
+* PLC-to-HMI and PLC-to-SCADA communication
+* Production automation documentation
 
-## IT/OT Portfolio Series
+---
+
+## IT/OT Portfolio Projects
 
 ### 1. Industrial IT/OT Network Architecture
 
-Conceptual industrial IT/OT network architecture covering zone segmentation, VLAN/IP planning, firewall rule logic, Industrial DMZ, secure remote access, and communication matrix documentation.
+Conceptual industrial IT/OT network architecture covering factory network segmentation, VLAN/IP planning, firewall rule logic, Industrial DMZ, secure remote access, and communication matrix documentation.
 
 Repository:
+[industrial-it-ot-network-architecture](https://github.com/AliSavarnejad/industrial-it-ot-network-architecture)
 
-https://github.com/AliSavarnejad/industrial-it-ot-network-architecture
+---
 
 ### 2. OPC UA Machine Data Flow and Communication Matrix
 
-Conceptual OPC UA documentation project showing machine data flow from PLC systems to SCADA, historians, MES, dashboards, and IT/OT systems using server/client roles, address-space modeling, communication matrices, and secure access control.
+Conceptual OPC UA documentation project showing machine data flow from PLC systems to SCADA, historians, MES, dashboards, and IT/OT systems using server/client roles, address-space modeling, communication matrices, and secure access concepts.
 
 Repository:
+[opc-ua-machine-data-flow](https://github.com/AliSavarnejad/opc-ua-machine-data-flow)
 
-https://github.com/AliSavarnejad/opc-ua-machine-data-flow
+---
 
-### 3. Steel Energy Consumption Prediction
+### 3. Production Data Model and MES/Data Flow
 
-Industrial AI project focused on predicting steel industry energy consumption using machine learning models.
+SQLite-based IT/OT production data model showing machine data, production orders, alarms, cycle records, energy readings, validation queries, and MES-style data flow documentation.
 
 Repository:
+[production-data-model-mes-flow](https://github.com/AliSavarnejad/production-data-model-mes-flow)
 
-https://github.com/AliSavarnejad/steel-energy-consumption-prediction
+---
 
-### 4. Next Project
+### 4. Simulated PLC Machine Data and Anomaly Analysis
 
-Production Data Model and MES/Database Data Flow
+Python-based project for simulating PLC-style machine operation data, including machine states, fault events, anomaly labels, validation checks, visual outputs, and engineering interpretation.
 
-Planned focus:
+Repository:
+[simulated-plc-machine-data-anomaly-analysis](https://github.com/AliSavarnejad/simulated-plc-machine-data-anomaly-analysis)
 
-- OPC UA tag to database column mapping
-- SQL schema design
-- Production orders
-- Machine events
-- Alarm logs
-- Cycle data
-- Energy readings
-- Data contract documentation
-- Event-driven vs time-series data flow
+---
+
+## Additional Industrial Data Project
+
+### Steel Energy Consumption Prediction
+
+Industrial machine learning project focused on predicting steel industry energy consumption using data analysis and machine learning models.
+
+Repository:
+[steel-energy-consumption-prediction](https://github.com/AliSavarnejad/steel-energy-consumption-prediction)
+
+---
 
 ## Portfolio Direction
 
 The portfolio follows a practical sequence:
 
 ```text
-Network → Protocol → Data → Industrial AI
+Network → Protocol → Data → Analysis → Industrial AI
 ```
 
 This means:
 
-- Project 1 explains where industrial data moves in an IT/OT network.
-- Project 2 explains how selected machine data can be exposed through OPC UA.
-- The next database/MES project will explain how production data can be stored, structured, and prepared for MES/database use.
-- The machine learning project shows the later direction toward industrial data and AI.
+* The network project explains where industrial data moves in an IT/OT environment.
+* The OPC UA project explains how selected machine data can be exposed from PLC-level systems.
+* The production data project explains how machine and production data can be structured in SQL for MES-style reporting.
+* The simulated machine data project shows how PLC-style machine behavior, faults, and anomalies can be generated, validated, visualized, and analyzed.
+* The energy prediction project shows the later direction toward industrial data and machine learning.
+
+---
+
+## Focus Areas
+
+* Machine connectivity
+* Production data flow
+* SCADA/MES interfaces
+* OPC UA
+* SQL-based production data modeling
+* Industrial data validation
+* Maintenance-oriented reporting
+* Industrial analytics
+
+---
 
 ## Goal
 
