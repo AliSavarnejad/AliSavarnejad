@@ -90,4 +90,4 @@ extending the portfolio toward.
 An Automation Engineer role with IT/OT focus, or an IT/OT role where PLC and automation experience
 is the technical foundation. Based in Germany, open to positions nationwide.
 
-**LinkedIn:** [linkedin.com/in/alisavarnejad](https://linkedin.com/in/alisavarnejad)
+**LinkedIn:** [linkedin.com/in/ali-savarnejad](https://www.linkedin.com/in/ali-savarnejad)
